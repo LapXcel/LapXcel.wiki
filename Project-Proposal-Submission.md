@@ -40,14 +40,10 @@ Criteria for success:
 
 - AWS Hosting: Utilize AWS services for scalable and reliable hosting solutions.
 - Data Ingestion Module: Collect telemetry data from various sim racing platforms in real-time.
-- Data Storage: Use AWS S3 and DynamoDB for storing raw and processed telemetry data.
+- Data Storage: Use something like AWS S3 and DynamoDB for storing raw and processed telemetry data.
 - Data Processing Pipeline: Implement AWS Lambda and AWS Glue for data transformation and preparation.
 - Machine Learning Models: Develop and train models using AWS SageMaker to analyze racing patterns and optimize lap times.
 - API Layer: Create RESTful APIs with AWS API Gateway to facilitate communication between the frontend and backend.
-- User Interface: Develop a web-based dashboard using React.js for visualizing telemetry data and performance insights.
-- Authentication and Security: Implement AWS Cognito for user authentication and ensure data security through encryption and access controls.
-- Continuous Integration/Continuous Deployment (CI/CD): Use AWS CodePipeline and CodeBuild for automated testing and deployment.
-- Monitoring and Logging: Utilize AWS CloudWatch and AWS X-Ray for monitoring application performance and troubleshooting.
 
 # Anticipated Risks (Engineering Challenges, etc.)
 
@@ -69,4 +65,6 @@ Criteria for success:
 
 # Initial Plans for First Release, Tool Setup, etc.
 
-IDK YET
+First release: Approximately Week 7. We will have the data extraction, denoising, and data organization completed by this point for the first release. This will be used for a future release in training the model.
+
+Tool Setup: We will set up all the cloud computing tools and the local generation tools before the first release of Week 7.
