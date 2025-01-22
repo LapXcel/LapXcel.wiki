@@ -38,11 +38,11 @@ Criteria for success:
 
 # Expected/Anticipated Architecture
 
-- AWS Hosting: Utilize AWS services for scalable and reliable hosting solutions.
+- Cloud Hosting: Utilize AWS/Azure/GCP services for scalable and reliable hosting solutions.
 - Data Ingestion Module: Collect telemetry data from various sim racing platforms in real-time.
 - Data Storage: Use something like AWS S3 and DynamoDB for storing raw and processed telemetry data.
-- Data Processing Pipeline: Implement AWS Lambda and AWS Glue for data transformation and preparation.
-- Machine Learning Models: Develop and train models using AWS SageMaker to analyze racing patterns and optimize lap times.
+- Data Processing Pipeline: Implement AWS Lambda/GCP Cloud Run and AWS Glue for data transformation and preparation.
+- Machine Learning Models: Develop and train models using something like AWS SageMaker to analyze racing patterns and optimize lap times.
 - API Layer: Create RESTful APIs with AWS API Gateway to facilitate communication between the frontend and backend.
 
 # Anticipated Risks (Engineering Challenges, etc.)
@@ -65,6 +65,6 @@ Criteria for success:
 
 # Initial Plans for First Release, Tool Setup, etc.
 
-First release: Approximately Week 7. We will have the data extraction, denoising, and data organization completed by this point for the first release. This will be used for a future release in training the model.
+First release: Approximately Week 7. We will have the data extraction, denoising, and data organization completed by this point for the first release. All the data will be stored in a database by this point. This will be used for a future release in training the model.
 
 Tool Setup: We will set up all the cloud computing tools and the local generation tools before the first release of Week 7.
