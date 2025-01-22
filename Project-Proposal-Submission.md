@@ -4,7 +4,14 @@ This project aims to develop a software solution to optimize sim racing by analy
 
 # Team Members and Their Roles
 
+Engy Elsayed: Developer
+Colby Todd: Developer
+Sarah Siage: Developer
+Samuel Braun: Developer
+
 # Customer name, email and affiliation
+
+Albert Genadri
 
 # Objectives (benefits to the customer, key things to accomplish, criteria for success)
 
