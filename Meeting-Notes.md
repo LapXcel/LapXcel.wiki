@@ -19,3 +19,4 @@
 - The model will be trained using reinforcement learning
 - For the model: give more points for "doing good", such as staying on the trajectory (that we will be manually setting until we find a better way)
 - Acceleration, braking and steering will be the main topics to focus on for now
+- What we should plan on doing now: set up the gym environment, create interaction between the game and the model, create reward
