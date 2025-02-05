@@ -1,4 +1,8 @@
 # Setting up parameters for reward function (crossQ model)
+"The reward signal is your way of communicating to the robot [agent] what you want it to achieve, not how you want it achieved."
+
+# Initial Attempt
+1. Finish a lap around spa in under 2:00.
 
 # Reward
 ## Lap Time
