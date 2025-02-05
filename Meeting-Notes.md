@@ -16,6 +16,6 @@
 - We are going to train on a windows EC2 spot instance (ex: g5.xlarge 0.28 USD/h roughly). Run the game and the training on there
 - Model to use is CrossQ
 - Initial training will be done on Sam's 4080
-- For the model: give more points for "doing good", such as staying on the trajectory (that we will be manually setting until we find a better way)
-* acceleration, braking and steering will be the main topics to focus on for now
 - The model will be trained using reinforcement learning
+- For the model: give more points for "doing good", such as staying on the trajectory (that we will be manually setting until we find a better way)
+- Acceleration, braking and steering will be the main topics to focus on for now
