@@ -12,3 +12,8 @@
 # 2025-01-1
  - Client wants to get better at sim racing
  - Wants a tool that will help improve their lap time
+# 2025-01-05
+- We are going to train on a windows EC2 spot instance (ex: g5.xlarge 0.28 USD/h roughly). Run the game and the training on there
+- Model to use is CrossQ
+- Initial training will be done on Sam's 4080
+- The model will be trained using reinforcement learning
