@@ -4,6 +4,8 @@
 # Initial Attempt
 1. Finish a lap around spa in under 2:00.
 
+We will require reward shaping or it will take too long to train the model.
+
 # Reward
 ## Lap Time
 The shorter the lap time, the higher the reward.
