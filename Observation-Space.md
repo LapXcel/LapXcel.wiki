@@ -1,4 +1,4 @@
-Our observation space will be focused on 4 parameters, speed, world_loc_x, world_loc_y, world_loc_z, velocity_x and velocity_y.
+Our observation space will be focused on 6 parameters, speed, world_loc_x, world_loc_y, world_loc_z, velocity_x and velocity_y.
 
 Observations is a Box with the following data:
 - "speed_kmh": The speed of the car in km/h [0.0, max_speed]
