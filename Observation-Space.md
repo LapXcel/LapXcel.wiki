@@ -1,0 +1,1 @@
+Our observation space will be focused on 4 parameters, speed, world_loc_x, world_loc_y and world_loc_z.
