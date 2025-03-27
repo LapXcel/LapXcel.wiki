@@ -1,1 +1,0 @@
-We will train our model using the Ferrari SF70H on Zaandvort.
