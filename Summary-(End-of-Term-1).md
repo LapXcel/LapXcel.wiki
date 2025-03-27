@@ -1,4 +1,4 @@
-# **Project Summary**
+# **Project Summary by End of Term 1**
 
 ### **Contributions by Team Members and Estimated Time Spent by Each Team Member**
 
