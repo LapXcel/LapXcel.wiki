@@ -1,1 +1,2 @@
-[ ] Tune the model
+- [ ] Tune the model
+- [ ] Mess with reward function
