@@ -82,3 +82,17 @@ Compatibility
 10. Support and Documentation
     * Comprehensive Tutorials: Provide in-app tutorials and guides to help users make the most of the features.
     * Customer Support Integration: Offer support channels (e.g., chat, email) for users to seek assistance.
+
+
+Test 1: Optimal Lap Calculation ❌
+File: test_requirements_validation.py
+Line: 45
+Requirement: Calculate theoretical best lap time and optimal racing line
+Why it fails: Racing line optimization algorithm not implemented yet
+What to say: "This validates a core functional requirement we're building next sprint"
+Test 2: Live Telemetry Streaming Latency ❌
+File: test_requirements_validation.py
+Line: 65
+Requirement: Real-time streaming with <50ms latency
+Why it fails: Latency tracking endpoint not built
+What to say: "This nice-to-have feature needs latency monitoring implementation"
