@@ -14,9 +14,9 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 <a name="team-meetings"></a>
 ## Team Meetings
 
-### Meeting 1: September 13, 2024 - Project Kickoff
+### Meeting 1: September 13, 2025 - Project Kickoff
 
-**Date:** September 13, 2024  
+**Date:** September 13, 2025  
 **Time:** 2:00 PM - 3:30 PM  
 **Attendees:** Samuel, Colby, Engy, Sarah  
 **Location:** SITE Building, Study Room 4025
@@ -51,13 +51,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Sarah: Draft initial requirements document (Due: Sept 18)
 - [x] All: Review capstone project guidelines (Due: Sept 15)
 
-**Next Meeting:** September 20, 2024
+**Next Meeting:** September 20, 2025
 
 ---
 
-### Meeting 2: September 20, 2024 - Architecture Planning
+### Meeting 2: September 20, 2025 - Architecture Planning
 
-**Date:** September 20, 2024  
+**Date:** September 20, 2025 
 **Time:** 3:00 PM - 5:15 PM  
 **Attendees:** Samuel, Colby, Engy, Sarah  
 **Location:** Virtual (Zoom)
@@ -91,13 +91,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Sarah: Write detailed requirements specification (Due: Sept 24)
 - [x] All: Submit project proposal to professor (Due: Sept 22)
 
-**Next Meeting:** September 27, 2024
+**Next Meeting:** September 27, 2025
 
 ---
 
-### Meeting 3: September 27, 2024 - Sprint 1 Planning
+### Meeting 3: September 27, 2025 - Sprint 1 Planning
 
-**Date:** September 27, 2024  
+**Date:** September 27, 2025
 **Time:** 1:00 PM - 2:30 PM  
 **Attendees:** Samuel, Colby, Engy, Sarah  
 **Location:** SITE Building, Study Room 4025
@@ -146,13 +146,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Samuel: Schedule first customer demo (Due: Oct 3)
 - [x] Sarah: Set up issue tracking in GitHub (Due: Sept 28)
 
-**Next Meeting:** October 4, 2024
+**Next Meeting:** October 4, 2025
 
 ---
 
-### Meeting 4: October 4, 2024 - Mid-Sprint Check-in
+### Meeting 4: October 4, 2025 - Mid-Sprint Check-in
 
-**Date:** October 4, 2024  
+**Date:** October 4, 2025 
 **Time:** 10:30 AM - 11:30 AM  
 **Attendees:** Samuel, Colby, Engy, Sarah  
 **Location:** Virtual (Zoom)
@@ -185,13 +185,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 2. Push sprint completion to Oct 13 (2 extra days)
 3. Next sprint will focus on core features
 
-**Next Meeting:** October 11, 2024
+**Next Meeting:** October 11, 2025
 
 ---
 
-### Meeting 5: October 11, 2024 - Sprint 1 Review & Sprint 2 Planning
+### Meeting 5: October 11, 2025 - Sprint 1 Review & Sprint 2 Planning
 
-**Date:** October 11, 2024  
+**Date:** October 11, 2025
 **Time:** 2:00 PM - 4:00 PM  
 **Attendees:** Samuel, Colby, Engy, Sarah  
 **Location:** SITE Building, Study Room 4025
@@ -255,13 +255,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Sarah: Update project wiki with Sprint 1 notes (Due: Oct 13)
 - [x] Samuel: Prepare demo for customer meeting (Due: Oct 23)
 
-**Next Meeting:** October 18, 2024
+**Next Meeting:** October 18, 2025
 
 ---
 
-### Meeting 6: October 18, 2024 - Mid-Sprint Progress
+### Meeting 6: October 18, 2025 - Mid-Sprint Progress
 
-**Date:** October 18, 2024  
+**Date:** October 18, 2025
 **Time:** 11:00 AM - 12:00 PM  
 **Attendees:** Samuel, Colby, Engy, Sarah  
 **Location:** Virtual (Zoom)
@@ -293,13 +293,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Samuel: Optimize telemetry batch processing (Due: Oct 21)
 - [x] Engy: Add downsampling to charts (Due: Oct 21)
 
-**Next Meeting:** October 25, 2024
+**Next Meeting:** October 25, 2025
 
 ---
 
-### Meeting 7: October 25, 2024 - Sprint 2 Review & Sprint 3 Planning
+### Meeting 7: October 25, 2025 - Sprint 2 Review & Sprint 3 Planning
 
-**Date:** October 25, 2024  
+**Date:** October 25, 2025
 **Time:** 3:00 PM - 5:00 PM  
 **Attendees:** Samuel, Colby, Engy, Sarah  
 **Location:** SITE Building, Study Room 4025
@@ -373,13 +373,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Colby: Set up MLflow server (Due: Oct 29)
 - [x] All: Update wiki documentation (Due: Oct 28)
 
-**Next Meeting:** November 1, 2024
+**Next Meeting:** November 1, 2025
 
 ---
 
-### Meeting 8: November 1, 2024 - ML Training Challenges
+### Meeting 8: November 1, 2025 - ML Training Challenges
 
-**Date:** November 1, 2024  
+**Date:** November 1, 2025 
 **Time:** 10:00 AM - 11:30 AM  
 **Attendees:** Samuel, Colby, Engy, Sarah  
 **Location:** Virtual (Zoom)
@@ -420,13 +420,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Team: Focus on completing non-ML features (Due: Nov 10)
 - [x] Sarah: Prepare realistic demo scenario (Due: Nov 5)
 
-**Next Meeting:** November 8, 2024
+**Next Meeting:** November 8, 2025
 
 ---
 
-### Meeting 9: November 8, 2024 - Sprint 3 Review & Final Sprint Planning
+### Meeting 9: November 8, 2025 - Sprint 3 Review & Final Sprint Planning
 
-**Date:** November 8, 2024  
+**Date:** November 8, 2025
 **Time:** 2:00 PM - 4:30 PM  
 **Attendees:** Samuel, Colby, Engy, Sarah  
 **Location:** SITE Building, Study Room 4025
@@ -502,13 +502,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Samuel: Final customer beta test (Due: Nov 19)
 - [x] All: Update wiki with final contributions (Due: Nov 20)
 
-**Next Meeting:** November 15, 2024 (Final Sprint Check-in)
+**Next Meeting:** November 15, 2025 (Final Sprint Check-in)
 
 ---
 
-### Meeting 10: November 15, 2024 - Final Sprint & Presentation Prep
+### Meeting 10: November 15, 2025 - Final Sprint & Presentation Prep
 
-**Date:** November 15, 2024  
+**Date:** November 15, 2025 
 **Time:** 1:00 PM - 3:00 PM  
 **Attendees:** Samuel, Colby, Engy, Sarah  
 **Location:** SITE Building, Study Room 4025
@@ -575,7 +575,7 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [ ] Sarah: Complete all documentation
 - [ ] All: Practice individual parts
 
-**Next Meeting:** November 18, 2024 (Presentation Practice 1)
+**Next Meeting:** November 18, 2025 (Presentation Practice 1)
 
 ---
 
@@ -597,9 +597,9 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 <a name="customer-meetings"></a>
 ## Customer Meetings
 
-### Customer Meeting 1: September 18, 2024 - Initial Project Discussion
+### Customer Meeting 1: September 18, 2025 - Initial Project Discussion
 
-**Date:** September 18, 2024  
+**Date:** September 18, 2025  
 **Time:** 7:00 PM - 8:30 PM  
 **Attendees:** Team + Alfred Genadri (Customer)  
 **Location:** Virtual (Zoom)
@@ -664,13 +664,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Alfred: Share list of common tracks/cars team uses (Due: Sept 21)
 - [x] Team: Send architecture diagram for feedback (Due: Sept 23)
 
-**Next Meeting:** October 3, 2024
+**Next Meeting:** October 3, 2025
 
 ---
 
-### Customer Meeting 2: October 3, 2024 - First Demo & Feedback
+### Customer Meeting 2: October 3, 2025- First Demo & Feedback
 
-**Date:** October 3, 2024  
+**Date:** October 3, 2025
 **Time:** 7:00 PM - 8:00 PM  
 **Attendees:** Team + Alfred Genadri  
 **Location:** Virtual (Zoom with screen share)
@@ -717,13 +717,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Alfred: Test plugin on his setup (Due: Oct 10)
 - [x] Alfred: Provide typical practice session data (Due: Oct 8)
 
-**Next Meeting:** October 24, 2024
+**Next Meeting:** October 24, 2025
 
 ---
 
-### Customer Meeting 3: October 24, 2024 - Core Features Demo
+### Customer Meeting 3: October 24, 2025 - Core Features Demo
 
-**Date:** October 24, 2024  
+**Date:** October 24, 2025
 **Time:** 7:00 PM - 8:15 PM  
 **Attendees:** Team + Alfred Genadri  
 **Location:** Virtual (Zoom with screen share)
@@ -786,13 +786,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Alfred: Provide feedback from team testing (Due: Nov 3)
 - [x] Team: Set up beta testing feedback form (Due: Oct 26)
 
-**Next Meeting:** November 7, 2024
+**Next Meeting:** November 7, 2025
 
 ---
 
-### Customer Meeting 4: November 7, 2024 - Beta Testing Feedback
+### Customer Meeting 4: November 7, 2025 - Beta Testing Feedback
 
-**Date:** November 7, 2024  
+**Date:** November 7, 2025
 **Time:** 7:00 PM - 8:30 PM  
 **Attendees:** Team + Alfred Genadri  
 **Location:** Virtual (Zoom)
@@ -857,13 +857,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Team: Consider open-source release after grading (TBD)
 - [x] Alfred: Final testing session before presentation (Due: Nov 19)
 
-**Next Meeting:** November 19, 2024 (Final Beta Test)
+**Next Meeting:** November 19, 2025 (Final Beta Test)
 
 ---
 
-### Customer Meeting 5: November 19, 2024 - Final Beta Test & Presentation Review
+### Customer Meeting 5: November 19, 2025 - Final Beta Test & Presentation Review
 
-**Date:** November 19, 2024  
+**Date:** November 19, 2025
 **Time:** 7:00 PM - 8:00 PM  
 **Attendees:** Team + Alfred Genadri  
 **Location:** Virtual (Zoom)
@@ -953,9 +953,9 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 <a name="professor-meetings"></a>
 ## Professor Meetings
 
-### Professor Meeting 1: September 20, 2024 - Project Approval
+### Professor Meeting 1: September 20, 2025 - Project Approval
 
-**Date:** September 20, 2024  
+**Date:** September 20, 2025
 **Time:** 2:00 PM - 2:30 PM  
 **Attendees:** Team + Professor Lethbridge  
 **Location:** SITE Building, Prof. Office 5070
@@ -1000,13 +1000,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Team: Schedule regular customer meetings (Done: weekly Thursdays)
 - [x] Team: Start documentation from day one (Ongoing)
 
-**Next Professor Check-in:** October 18, 2024
+**Next Professor Check-in:** October 18, 2025
 
 ---
 
-### Professor Meeting 2: October 18, 2024 - Progress Check
+### Professor Meeting 2: October 18, 2025 - Progress Check
 
-**Date:** October 18, 2024  
+**Date:** October 18, 2025 
 **Time:** 3:00 PM - 3:20 PM  
 **Attendees:** Team + Professor Lethbridge  
 **Location:** SITE Building, Prof. Office 5070
@@ -1050,13 +1050,13 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Team: Update wiki with all meetings (Due: Oct 25)
 - [x] Team: Start presentation outline (Due: Nov 1)
 
-**Next Professor Check-in:** November 15, 2024
+**Next Professor Check-in:** November 15, 2025
 
 ---
 
-### Professor Meeting 3: November 15, 2024 - Pre-Presentation Check
+### Professor Meeting 3: November 15, 2025 - Pre-Presentation Check
 
-**Date:** November 15, 2024  
+**Date:** November 15, 2025
 **Time:** 11:00 AM - 11:30 AM  
 **Attendees:** Team + Professor Lethbridge  
 **Location:** SITE Building, Prof. Office 5070
@@ -1109,7 +1109,7 @@ Comprehensive record of all team meetings, customer interactions, and professor 
 - [x] Team: Code freeze (Due: Nov 21)
 - [x] Team: Update wiki with final status (Due: Nov 20)
 
-**Final Presentation:** Week of November 24-December 1, 2024
+**Final Presentation:** Week of November 24-December 1, 2025
 
 ---
 
