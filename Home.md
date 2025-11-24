@@ -4,19 +4,6 @@
 
 This wiki contains comprehensive documentation about the LapXcel Sim Racing Telemetry Optimizer project, including meeting notes, team contributions, technical challenges, and project timeline.
 
----
-
-## Quick Links
-
-- [📋 Meeting Notes](./Meeting-Notes.md) - All team and customer meetings
-- [👥 Team Contributions](./Team-Contributions.md) - Individual member work and hours
-- [📅 Project Timeline](./Timeline.md) - Milestones and progress
-- [🔧 Technical Challenges](./Challenges.md) - Problems faced and solutions
-- [📚 Documentation Index](./Documentation.md) - Links to all technical docs
-- [🎓 Lessons Learned](./Lessons-Learned.md) - Key takeaways from the project
-
----
-
 ## Project Overview
 
 **LapXcel: Sim Racing Telemetry Optimizer**
@@ -68,10 +55,10 @@ LapXcel is an advanced telemetry analytics platform designed to optimize sim rac
 
 ### Time Investment
 - **Total Team Hours:** ~480 hours
-- **Samuel:** 125 hours
-- **Colby:** 115 hours
-- **Engy:** 120 hours
-- **Sarah:** 120 hours
+- **Samuel:** 120 hours (25%)
+- **Colby:** 120 hours (25%)
+- **Engy:** 120 hours (25%)
+- **Sarah:** 120 hours (25%)
 
 ---
 
